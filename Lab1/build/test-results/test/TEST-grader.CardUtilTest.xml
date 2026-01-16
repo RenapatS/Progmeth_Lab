@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="grader.CardUtilTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-01-12T06:55:37.644Z" hostname="MacBookAir.local" time="0.003">
+  <properties/>
+  <testcase name="testCardExistsInDeckList()" classname="grader.CardUtilTest" time="0.001"/>
+  <testcase name="testIsExistsInListCard()" classname="grader.CardUtilTest" time="0.0"/>
+  <testcase name="testIsExistsInListDeck()" classname="grader.CardUtilTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.grader.RangeUnitTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-01-16T03:13:52.958Z" hostname="MacBookAir.local" time="0.005">
+  <properties/>
+  <testcase name="testAttackWhite()" classname="test.grader.RangeUnitTest" time="0.001"/>
+  <testcase name="testMove()" classname="test.grader.RangeUnitTest" time="0.001"/>
+  <testcase name="testAttackRed()" classname="test.grader.RangeUnitTest" time="0.001"/>
+  <testcase name="testParentChild()" classname="test.grader.RangeUnitTest" time="0.0"/>
+  <testcase name="testAttackFlying()" classname="test.grader.RangeUnitTest" time="0.0"/>
+  <testcase name="testMoveIllegal()" classname="test.grader.RangeUnitTest" time="0.0"/>
+  <testcase name="testConstructor()" classname="test.grader.RangeUnitTest" time="0.001"/>
+  <system-out><![CDATA[hydra1 attacks hydra2
+hydra1 attacks hydra4
+hydra2 attacks hydra1
+hydra2 attacks hydra4
+hydra1 attacks mul1
+hydra1 attacks hydra2
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

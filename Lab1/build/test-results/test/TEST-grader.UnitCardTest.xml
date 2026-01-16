@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="grader.UnitCardTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-01-12T06:55:37.649Z" hostname="MacBookAir.local" time="0.003">
+  <properties/>
+  <testcase name="testBadConstructor()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testSetBloodCost()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testSetFlavorText()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testSetHealth()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testEquals()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testSetName()" classname="grader.UnitCardTest" time="0.001"/>
+  <testcase name="testConstructor()" classname="grader.UnitCardTest" time="0.0"/>
+  <testcase name="testSetPower()" classname="grader.UnitCardTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

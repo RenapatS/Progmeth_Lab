@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.grader.BaseUnitTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-01-16T03:13:52.929Z" hostname="MacBookAir.local" time="0.013">
+  <properties/>
+  <testcase name="testAttackFlying()" classname="test.grader.BaseUnitTest" time="0.007"/>
+  <testcase name="testAttack()" classname="test.grader.BaseUnitTest" time="0.001"/>
+  <testcase name="testMoveIllegal()" classname="test.grader.BaseUnitTest" time="0.001"/>
+  <testcase name="testSetter()" classname="test.grader.BaseUnitTest" time="0.0"/>
+  <testcase name="testMoveLegal()" classname="test.grader.BaseUnitTest" time="0.001"/>
+  <testcase name="testConstructor()" classname="test.grader.BaseUnitTest" time="0.001"/>
+  <system-out><![CDATA[lv1 attacks lv2
+lv1 attacks lv2
+lv1 attacks lv4
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
