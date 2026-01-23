@@ -1,0 +1,44 @@
+package card.base;
+
+import player.Player;
+
+//You CAN modify the first line
+public abstract class UnitCard extends Card  {
+
+	private int power;
+	private int health;
+	public UnitCard(String name, String flavorText, int bloodCost, int power, int health) {
+        super(name,flavorText,bloodCost);
+		setPower(power);
+		setHealth(health);
+	}
+
+	public abstract int attackUnit(UnitCard u);
+
+	public int attackPlayer(Player opponent) {
+		opponent.takeDamage(this.power);
+		return this.power;
+	}
+
+	public int getPower() {
+    	return power;
+	}
+	public int getHealth() {
+		return health;
+	}
+	public void setPower(int power) {
+		if(power<0)power=0;
+    	this.power = power;
+	}
+	public void setHealth(int health) {
+		if(health<0)health=0;
+		this.health = health;
+	}
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return super.getName() + "\tCost: " + this.getBloodCost() +"\t(POW: " + this.getPower() + ", HP: " + this.getHealth() + ")";
+	}
+
+}
