@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="grader.container.DishTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-01-30T10:42:03.269Z" hostname="MacBookAir.local" time="0.013">
+  <properties/>
+  <testcase name="testVerifyContentInedible()" classname="grader.container.DishTest" time="0.007"/>
+  <testcase name="testVerifyContent()" classname="grader.container.DishTest" time="0.001"/>
+  <testcase name="testClean()" classname="grader.container.DishTest" time="0.0"/>
+  <testcase name="testToString()" classname="grader.container.DishTest" time="0.001"/>
+  <testcase name="testToStringDirty()" classname="grader.container.DishTest" time="0.001"/>
+  <testcase name="testNoParameterConstructor()" classname="grader.container.DishTest" time="0.0"/>
+  <testcase name="testVerifyContentDirty()" classname="grader.container.DishTest" time="0.0"/>
+  <testcase name="testIsDirty()" classname="grader.container.DishTest" time="0.001"/>
+  <testcase name="testParameterConstructor()" classname="grader.container.DishTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

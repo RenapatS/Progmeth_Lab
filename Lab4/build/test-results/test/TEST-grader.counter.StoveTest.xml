@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="grader.counter.StoveTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-01-30T10:42:03.298Z" hostname="MacBookAir.local" time="0.002">
+  <properties/>
+  <testcase name="testConstructor1Param()" classname="grader.counter.StoveTest" time="0.0"/>
+  <testcase name="testInteractNonPan()" classname="grader.counter.StoveTest" time="0.0"/>
+  <testcase name="testInteractPan()" classname="grader.counter.StoveTest" time="0.0"/>
+  <testcase name="testInteract()" classname="grader.counter.StoveTest" time="0.001"/>
+  <testcase name="testUpdate()" classname="grader.counter.StoveTest" time="0.0"/>
+  <testcase name="testConstructor()" classname="grader.counter.StoveTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
