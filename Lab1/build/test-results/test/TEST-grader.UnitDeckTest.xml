@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="grader.UnitDeckTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-01-12T06:55:37.654Z" hostname="MacBookAir.local" time="0.004">
+<testsuite name="grader.UnitDeckTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-01-31T02:44:02.279Z" hostname="MacBookAir.local" time="0.008">
   <properties/>
-  <testcase name="testBadConstructor()" classname="grader.UnitDeckTest" time="0.0"/>
+  <testcase name="testBadConstructor()" classname="grader.UnitDeckTest" time="0.001"/>
   <testcase name="testAddCardNonExist()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testRemoveNonExistingCard()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testCardCount()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testAddCardExist()" classname="grader.UnitDeckTest" time="0.0"/>
+  <testcase name="testRemoveNonExistingCard()" classname="grader.UnitDeckTest" time="0.001"/>
+  <testcase name="testCardCount()" classname="grader.UnitDeckTest" time="0.001"/>
+  <testcase name="testAddCardExist()" classname="grader.UnitDeckTest" time="0.001"/>
   <testcase name="testExistsInDeck()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testEquals()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testRemoveExistingCard()" classname="grader.UnitDeckTest" time="0.0"/>
+  <testcase name="testEquals()" classname="grader.UnitDeckTest" time="0.001"/>
+  <testcase name="testRemoveExistingCard()" classname="grader.UnitDeckTest" time="0.001"/>
   <testcase name="testSetName()" classname="grader.UnitDeckTest" time="0.0"/>
-  <testcase name="testConstructor()" classname="grader.UnitDeckTest" time="0.001"/>
+  <testcase name="testConstructor()" classname="grader.UnitDeckTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

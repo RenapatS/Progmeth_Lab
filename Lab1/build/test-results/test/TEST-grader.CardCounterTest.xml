@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="grader.CardCounterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-01-12T06:55:37.635Z" hostname="MacBookAir.local" time="0.008">
+<testsuite name="grader.CardCounterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-01-31T02:44:02.259Z" hostname="MacBookAir.local" time="0.009">
   <properties/>
-  <testcase name="testBadConstructor()" classname="grader.CardCounterTest" time="0.007"/>
-  <testcase name="testConstructor()" classname="grader.CardCounterTest" time="0.001"/>
+  <testcase name="testBadConstructor()" classname="grader.CardCounterTest" time="0.008"/>
+  <testcase name="testConstructor()" classname="grader.CardCounterTest" time="0.0"/>
   <testcase name="testSetCount()" classname="grader.CardCounterTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
