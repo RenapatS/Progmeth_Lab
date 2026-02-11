@@ -146,19 +146,16 @@ public class GameLogic {
 		Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
 		alert.setTitle("Congratulations");
 		alert.setHeaderText(null);
-
-		ButtonType yesButton = new ButtonType("YES");
-		ButtonType noButton = new ButtonType("NO");
-
-		alert.getButtonTypes().setAll(yesButton, noButton);
+		alert.setContentText(dialogueString);
+		alert.getButtonTypes().setAll(ButtonType.YES, ButtonType.NO);
 		alert.showAndWait();
-
-		if (alert.getResult() == yesButton) {
+		if (alert.getResult() == ButtonType.YES) {
 			resetGame();
 		} else {
 			Platform.exit();
 		}
-		
+
+
 	}
 	//===========================================================================
 	
